@@ -273,7 +273,9 @@ function Footer() {
       <div className="wrap foot">
         <div>
           <img src="/logo.png" width="120" height="57" alt="Pickhop" loading="lazy" />
-          <p className="foot-note">Pickhop.com.ng is part of the Rollyadams Techworld Limited family.</p>
+          <p className="foot-note">Pickhop is operated by {CONTACT.legalName} ({CONTACT.rc}).</p>
+          <p className="foot-note">{CONTACT.address}</p>
+          <p className="foot-note"><a href={'mailto:' + CONTACT.email}>{CONTACT.email}</a> · <a href={'tel:' + CONTACT.phone}>{CONTACT.phoneLabel}</a></p>
         </div>
         <nav aria-label="Footer">
           {NAV.map((n) => <a key={n.id} href={'#' + n.id}>{n.label}</a>)}
@@ -284,7 +286,7 @@ function Footer() {
         </div>
       </div>
       <div className="wrap">
-        <p className="legal">© {new Date().getFullYear()} Rollyadams Techworld Limited. All rights reserved. <a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms of Service</a></p>
+        <p className="legal">© {new Date().getFullYear()} Rollyadams Techworld Ltd ({CONTACT.rc}). All rights reserved. <a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms of Service</a></p>
       </div>
     </footer>
   )

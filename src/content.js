@@ -13,6 +13,9 @@ export const CONTACT = {
   instagramLabel: '@pickhop_nigeria',
   company: 'https://www.rollyadamstechworld.com.ng/',
   companyLabel: 'www.rollyadamstechworld.com.ng',
+  legalName: 'ROLLYADAMS TECHWORLD LTD',
+  rc: 'RC 9930816',
+  address: '112 Awolowo Road, Awolowo Wayotaota, Ota, Ogun State, Nigeria',
 }
 
 export const NAV = [
